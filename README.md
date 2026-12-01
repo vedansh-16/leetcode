@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vedansh-16/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/vedansh-16/leetcode/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/vedansh-16/leetcode/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/vedansh-16/leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/vedansh-16/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vedansh-16/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vedansh-16/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/vedansh-16/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vedansh-16/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/vedansh-16/leetcode/tree/master/0022-generate-parentheses) |
+| [0125-valid-palindrome](https://github.com/vedansh-16/leetcode/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/vedansh-16/leetcode/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/vedansh-16/leetcode/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/vedansh-16/leetcode/tree/master/0383-ransom-note) |
